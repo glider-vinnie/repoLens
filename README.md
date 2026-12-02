@@ -11,7 +11,7 @@
 [![TypeScript 5.9.3](https://img.shields.io/badge/TypeScript-5.9.3-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS 4.3.3](https://img.shields.io/badge/Tailwind_CSS-4.3.3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-[Use the live deployment](https://repodoc-rouge.vercel.app/) · [Source repository](https://github.com/glider-vinnie/repoLens)
+[Use the live deployment](https://repo-lens-ai-app.vercel.app/) · [Source repository](https://github.com/glider-vinnie/repoLens)
 
 ## Overview
 
@@ -118,7 +118,7 @@ The GitHub tree is limited to 500 file paths. Raw file content is capped at 12,0
 | Dependency sources | npm registry, PyPI JSON API | Latest package-version lookups. |
 | Optional AI | OpenAI-compatible chat-completions API | JSON-formatted enrichment for overview, architecture, and documentation. |
 | Storage | In-memory Map, browser sessionStorage | One-hour server cache and per-browser-session result cache; no database is implemented. |
-| Deployment | Vercel live deployment | The public application is available at [repodoc-rouge.vercel.app](https://repodoc-rouge.vercel.app/). |
+| Deployment | Vercel live deployment | The public application is available at [repodoc-rouge.vercel.app](https://repo-lens-ai-app.vercel.app/). |
 
 ## Project structure
 
@@ -224,7 +224,7 @@ The endpoint returns the repository metadata, available analysis sections, an <c
 
 ## Deployment
 
-The current live deployment is [repodoc-rouge.vercel.app](https://repodoc-rouge.vercel.app/).
+The current live deployment is [repodoc-rouge.vercel.app](https://repo-lens-ai-app.vercel.app/).
 
 The repository does not include a <code>vercel.json</code>, Dockerfile, Compose file, CI workflow, or other infrastructure-as-code definition. To configure another deployment, use a Next.js-compatible host and set the optional environment variables described above in that host’s secret/environment settings. Production-specific deployment settings are not versioned in this repository.
 
